@@ -1,0 +1,4 @@
+# 只上传 memory 记录和 README，其他忽略
+.workbuddy/memory/
+README.md
+.gitignore
