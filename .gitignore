@@ -1,4 +1,8 @@
-# 只上传 memory 记录和 README，其他忽略
-.workbuddy/memory/
-README.md
-.gitignore
+# WorkBuddy 记录仓库规则
+# 默认上传：.workbuddy/memory/ 下所有记录、README.md、上传脚本、.gitignore
+# 注意：不要忽略 .workbuddy/memory/，那是本仓库的核心内容
+
+# 排除临时/不应上传的文件
+*.tmp
+*.log
+.DS_Store
